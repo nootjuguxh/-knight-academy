@@ -142,10 +142,11 @@
                 <i class="fa-solid fa-podcast text-2xl"></i>
             </div>
             <div class="flex-1 text-center md:text-left">
-                <h3 class="text-lg font-bold text-gray-800">Daily Chess Briefing</h3>
-                <p class="text-sm text-gray-500 mb-2">Episode 42: Controlling the Center</p>
+                <h3 class="text-lg font-bold text-gray-800">Featured Podcast: Perpetual Chess</h3>
+                <p class="text-sm text-gray-500 mb-2">Adult Improver Series: Strategies for busy players.</p>
                 <audio controls class="w-full h-8">
-                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    <!-- Audio link remains an external URL and is correct -->
+                    <source src="https://traffic.libsyn.com/perpetualchess/Ep._166_Adult_Improver_Stacia_Melton.mp3" type="audio/mpeg">
                     Your browser does not support audio.
                 </audio>
             </div>
@@ -166,7 +167,8 @@
                 <!-- Aspect Ratio Container (16:9) - FIXES CROPPING -->
                 <div class="aspect-video bg-black relative group">
                     <video controls class="w-full h-full">
-                        <source src="C:\Users\Administrator\Desktop\Multimedia Projects\Screen Recording 2025-11-03 164725.mp4" type="video/mp4">
+                        <!-- PATH FIXED: Use simple filename since it's in the same folder as index.html -->
+                        <source src="Screen Recording 2025-11-03 164725.mp4" type="video/mp4">
                         Your browser does not support the video tag.
                     </video>
                 </div>
@@ -177,7 +179,6 @@
                     </div>
                     <h3 class="text-2xl font-bold mb-3 text-gray-900">My game Vs General Zod</h3>
                     <p class="text-gray-600 mb-6 leading-relaxed flex-1">A deep dive into my recent match against a tough opponent. Watch how we handle the opening traps.</p>
-                    <button class="w-full py-3 border-2 border-gray-200 rounded-lg font-semibold text-gray-600 hover:border-amber-500 hover:text-amber-600 transition">View Resources</button>
                 </div>
             </div>
 
@@ -186,8 +187,8 @@
                 <!-- Aspect Ratio Container (16:9) - FIXES CROPPING -->
                 <div class="aspect-video bg-black relative group">
                     <video controls class="w-full h-full">
-                        <!-- UPDATED PATH BELOW -->
-                        <source src="C:\Users\Administrator\Desktop\Multimedia Projects\Screen Recording 2025-07-30 141123.mp4" type="video/mp4">
+                        <!-- PATH FIXED: Use simple filename since it's in the same folder as index.html -->
+                        <source src="Screen Recording 2025-07-30 141123.mp4" type="video/mp4">
                         Your browser does not support the video tag.
                     </video>
                 </div>
@@ -198,7 +199,6 @@
                     </div>
                     <h3 class="text-2xl font-bold mb-3 text-gray-900">Can You Solve This Puzzle?</h3>
                     <p class="text-gray-600 mb-6 leading-relaxed flex-1">Spot the winning move! Watch the recording carefully and find the hidden tactic before I reveal it.</p>
-                    <button class="w-full py-3 border-2 border-gray-200 rounded-lg font-semibold text-gray-600 hover:border-amber-500 hover:text-amber-600 transition">View Resources</button>
                 </div>
             </div>
         </div>
@@ -260,9 +260,6 @@
                         <li class="flex items-start"><div class="mt-1 mr-3 flex-shrink-0 w-6 h-6 rounded-full bg-green-100 text-green-600 flex items-center justify-center"><i class="fa-solid fa-check text-sm"></i></div> Daily Puzzle Challenges</li>
                         <li class="flex items-start"><div class="mt-1 mr-3 flex-shrink-0 w-6 h-6 rounded-full bg-green-100 text-green-600 flex items-center justify-center"><i class="fa-solid fa-check text-sm"></i></div> Community Tournaments</li>
                     </ul>
-                    <button class="mt-6 bg-gray-900 text-white px-8 py-3 rounded-lg shadow-lg hover:bg-gray-800 transition transform hover:-translate-y-0.5">
-                        Read Our Blog
-                    </button>
                 </div>
             </div>
             <div class="md:w-1/2 w-full">
@@ -273,8 +270,8 @@
                     </p>
                     <div class="mt-6 flex items-center justify-center space-x-3">
                         <div class="w-10 h-10 bg-gray-300 rounded-full overflow-hidden">
-                             <!-- UPDATED IMAGE PATH -->
-                             <img src="C:\Users\Administrator\Desktop\Multimedia Projects\Screenshot 2025-11-23 163339.png" class="w-full h-full object-cover" alt="Kasparov">
+                             <!-- PATH FIXED: Use simple filename since it's in the same folder as index.html -->
+                             <img src="Screenshot 2025-11-23 163339.png" class="w-full h-full object-cover" alt="Kasparov">
                         </div>
                         <p class="font-bold text-amber-800">- Garry Kasparov</p>
                     </div>
@@ -295,7 +292,7 @@
                     <p class="text-gray-500 mt-2">Start your journey to mastery today.</p>
                 </div>
                 
-                <!-- UPDATED FORM: Standard HTML Submission (Works from Desktop) -->
+                <!-- This form uses the FormSubmit service which works once you confirm your email. -->
                 <form action="https://formsubmit.co/mohamednoorhassan298@gmail.com" method="POST" class="space-y-5">
                     
                     <!-- Hidden settings for the email -->
@@ -390,10 +387,6 @@
         btn.addEventListener('click', () => {
             menu.classList.toggle('hidden');
         });
-
-        // NOTE: The complex 'handleSubmit' function has been removed.
-        // We are now using standard HTML submission which works better 
-        // when running the file directly from your computer (C:/Users...).
 
         // Sound Effect Simulation
         function playClickSound() {
